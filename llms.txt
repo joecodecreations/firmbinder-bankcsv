@@ -1,0 +1,22 @@
+# Bank Statement PDF-to-CSV & QuickBooks Cleaner
+
+> 100% browser-local bank and credit card PDF statement converter with mathematical Opening + Credits - Debits = Closing reconciliation, automatic multi-month deduplication, QuickBooks QBO/OFX, formatted Excel (.xlsx), and Divorce Financial Exhibit PDF export.
+
+Publisher: Firmbinder LLC (https://firmbinder.com) | Support: support@firmbinder.com
+Architecture: 100% local-first on-device storage (zero cloud uploads).
+
+## Core Pages
+- Home: https://bankcsv.firmbinder.com/
+- Interactive Local Workspace: https://bankcsv.firmbinder.com/app/
+- Pricing: https://bankcsv.firmbinder.com/pricing/
+- Privacy Policy: https://bankcsv.firmbinder.com/privacy/
+- Terms of Service: https://bankcsv.firmbinder.com/terms/
+- Support: https://bankcsv.firmbinder.com/support/
+
+## Guides
+- https://bankcsv.firmbinder.com/guides/convert-chase-bank-statement-pdf-to-csv-offline/
+- https://bankcsv.firmbinder.com/guides/bank-of-america-and-wells-fargo-pdf-to-quickbooks-qbo/
+- https://bankcsv.firmbinder.com/guides/reconcile-bank-statement-opening-closing-balance-errors/
+- https://bankcsv.firmbinder.com/guides/divorce-financial-discovery-12-month-bank-statements/
+- https://bankcsv.firmbinder.com/guides/clean-credit-card-pdf-statements-for-xero-and-excel/
+- https://bankcsv.firmbinder.com/guides/why-never-upload-bank-statements-to-online-pdf-converters/

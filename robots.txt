@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bankcsv.firmbinder.com/sitemap.xml
